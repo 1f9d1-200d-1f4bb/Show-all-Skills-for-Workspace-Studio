@@ -1,5 +1,7 @@
 # Show all Skills for Workspace Studio
 
+[![version](https://img.shields.io/github/manifest-json/v/1f9d1-200d-1f4bb/Show-all-Skills-for-Workspace-Studio?color=4285F4&label=version)](https://github.com/1f9d1-200d-1f4bb/Show-all-Skills-for-Workspace-Studio/releases) [![license](https://img.shields.io/github/license/1f9d1-200d-1f4bb/Show-all-Skills-for-Workspace-Studio?color=4285F4)](LICENSE) ![manifest v3](https://img.shields.io/badge/manifest-v3-4285F4) ![chrome 111+](https://img.shields.io/badge/chrome-111%2B-4285F4?logo=googlechrome&logoColor=white) ![permissions none requested](https://img.shields.io/badge/permissions-none%20requested-34A853)
+
 A tiny Chrome extension that makes Google Workspace Studio show **all** of your
 skills instead of the first 50.
 
