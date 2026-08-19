@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Show all Skills for Workspace Studio",
-  "version": "1.1.0",
+  "version": "26.8.18",
   "description": "See every skill in Google Workspace Studio. Lifts the hidden 50-item list limit so all your skills stay visible.",
   "minimum_chrome_version": "111",
   "icons": {
